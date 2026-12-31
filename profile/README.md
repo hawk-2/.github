@@ -1,4 +1,4 @@
-Hey, we're hawk<sup>2</sup> (or hawksquared). We're based in NYC, and we go to Hunter College High School.
+Hey, we're hawk<sup>2</sup> (or HawkSquared). We're based in NYC, and we're from Hunter College High School.
 
 You can view our public repositories below. We've organized them in the style of subways.
 
